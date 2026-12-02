@@ -1,62 +1,30 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 01/12/26
 
 ## AIM:
+To determine the acceleration of four bar linkages given, input is crank(ω2) and find the angular acceleration of coupler (α3) and rocker(α4).
 
-###   To determine & simulate the displacement & velocity analysis for the given four bar chain mechanism. 
 
-###   In a four bar chain ABCD, AD is fixed and is 120 mm long. The crank AB is 30 mm long and rotates at 100 rpm clockwise, while the link CD = 60mm oscillates about D. BC and AD are of equal lengths. ∟BAD = 600.
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
-
-## REQUIREMENTS:
-###  ●	Mech Analyzer software.
-###  ●	Processor: Minimum 1.5 GHz
-###  ●	RAM: Minimum 512 MB
-###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
-###  ●	Dependencies: Microsoft .Net 2.0 framework
-###  ●	Mini Drafter.
-###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
-###   5. Join BC and DC 
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
-
-###   This value of VBA is used to decide the scale for the velocity diagram 
-###   Let us construct the velocity diagram taking a scale: 
-###   0.3141 m/s = 60 mm (say) 
-###   1. The fixed link AD, appears as a point in the velocity diagram 
-###   2. From a, draw ab = 60mm, perpendicular to AB in configuration diagram and in the direction of velocity (downward direction) 
-###   3. From b, draw vector bc perpendicular to BC
-###   4. From (a,d), draw vector cd perpendicular to CD. This will intersect the previous vector at c.  
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/76094ae8-a8af-48f3-b2c4-472ab800cc8e)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/cb44fabe-6e16-4550-a2ec-4ee0f4cb6774)
-
-###   1. First measure cd from velocity diagram  
-###   2. Now, Calculate VCd using the scale of the diagram 
-###   3. Finally, calculate ωcd from the relation v = rω 
-###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/97627fa4-0d38-412c-8745-082bd7b85299)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/15f7e50d-486d-46d0-bed0-8f51b36e7396)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/b01469ff-cb80-4ca6-a6ef-ae521ee9b717)
+​1.Open the Variables tab and enter the link lengths, crank angle, and angular velocity values.
+​2.Observe the Position Diagram to verify the linkage configuration at the given scale.
+​3.Click Play or Rotate to animate the four-bar mechanism and check its motion.
+​4.Read the required linear/angular velocity and acceleration values from the Velocity Diagram and Acceleration Diagram.
+​5.Repeat the process for different crank angles and record the results for comparison.
+<img width="993" height="507" alt="Screenshot 2026-12-02 145928" src="https://github.com/user-attachments/assets/7783503a-2fae-4f65-8d73-6cbf983aebee" />
 
 
 ## Output:
+<img width="1920" height="1080" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/40f944c4-e135-42f9-a169-20ea9fa84cc9" />
+
+<img width="993" height="507" alt="Screenshot 2026-12-02 145928" src="https://github.com/user-attachments/assets/3ac980e3-425a-441e-828b-0c31eee7063e" />
 
 
-### Name:
-### Register Number: 
+
+### Name:P.Pooja sri
+### Register Number: 26018336
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
