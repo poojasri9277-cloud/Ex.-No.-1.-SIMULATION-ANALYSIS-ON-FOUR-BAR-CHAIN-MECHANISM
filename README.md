@@ -8,11 +8,16 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 
 
 ## PROCEDURE:
-​1.Open the Variables tab and enter the link lengths, crank angle, and angular velocity values.
+​1.Open the Variables tab and enter the link lengths, crank angle, and angular velocity values.                                                                        
+
 ​2.Observe the Position Diagram to verify the linkage configuration at the given scale.
+
 ​3.Click Play or Rotate to animate the four-bar mechanism and check its motion.
+
 ​4.Read the required linear/angular velocity and acceleration values from the Velocity Diagram and Acceleration Diagram.
+
 ​5.Repeat the process for different crank angles and record the results for comparison.
+
 <img width="993" height="507" alt="Screenshot 2026-12-02 145928" src="https://github.com/user-attachments/assets/7783503a-2fae-4f65-8d73-6cbf983aebee" />
 
 
